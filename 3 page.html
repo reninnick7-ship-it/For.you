@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Love Letter 💌</title>
+
+<style>
+body{
+margin:0;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#ffd6e0;
+overflow:hidden;
+padding:20px;
+}
+
+/* floating emojis */
+.emoji{
+position:absolute;
+bottom:-50px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-100vh);opacity:0;}
+}
+
+/* letter box */
+.letter{
+background:white;
+padding:35px;
+border-radius:20px;
+width:90%;
+max-width:420px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+z-index:2;
+position:relative;
+font-family:cursive;
+max-height:85vh;
+overflow:auto;
+}
+
+.letter h2{
+text-align:center;
+color:#ff4d6d;
+margin-top:0;
+}
+
+.letter p{
+line-height:1.7;
+white-space:pre-wrap;
+}
+
+.sign{
+text-align:right;
+margin-top:20px;
+color:#ff4d6d;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="letter">
+<h2>💌 For You</h2>
+
+<p>
+CHELLE KUTTYYY!!!,<br><br>
+
+ 
+I LOVE YOU... da thanggom....
+
+   idhe aramikiredhuku munadi dada ungge kitte
+   sorryyyy kekkenum naa panne allathukum naa ungge la
+   kette paduthunedhuku ,ollungga pesame irundhedhuku,
+   seriya pathukadhedhu ku,ollungge purinjjikadhedhuku ,
+   yennaku theridhu chellam nee soldre allame crt dhan
+   ana yennaku purilai ah ille seriya purinjjike  matrena adhume
+   therila na like adhu adhooo oru mari irukku naa adho thappa irukken
+   nu mattum theridhu BUT.
+
+   Naa nejema soldren papa yenne neraiya vati neengge manichittingge oru 
+   vaty ille rendu vaty ille neraiya vati aalla vatium yennele dhan prechene 
+   veredhu nu yennaku theridhu naa adhukume worth ille naa irundhum projjenam ille
+   nee pesunalum naa yennele adhuku seriya badhul solle mudiyadhu But
+   
+   yenna le unne nall la pathuke mudium adhume pesame adhukane solution ne
+   naa pesame adhu seri pandrethuku yennele unneku effect podu mudium 
+   yenneku thirium adhu nall la dhan naa pesame seri ane answer unneku kudukame 
+   irukken coz yennakum adhu kane solution theriyadhu yen mele thappu irukke modhu 
+   adhe naa seri panne thappane solution there matten but adhe lam therema yennele 
+   unne fix panne mudium naa un mela vechi irukke love ah le naa unne seri pannuven
+   naa podre effects la naa seri pannuven .Ennnn soldren na?,
+
+   naa podre effects and love unne hurt akkadhu but naa seriya unnekane
+   answer therele na unne hurt akkum that's why, naa senda podre time le naa
+   pesuna nee hurt ave rombe yennaku nee kekkure solution therile naa thappu 
+   panniten nu therinjje kepprom yenneku sollution there mudile yennale mudile 
+   like naane adhe nenaichi kestte pade modhu nee adhe nenaichi avulow feel panni 
+   iruppe avulow hurt aaye iruppe nu nenaichale kesttam ma irukku kennule irundhu
+   theni ah verum unne pathi purinjjikitedhu keggedhan naa adhum pesame irukken 
+   oru nall idhu kane answer allam naa un kai ye pudichi unne nera pathu allathukum 
+   sorry kettu unne seri pannuven yenne nambe naa promies pandren un nambikaiye odaike 
+   matten naa nejema soldren idhhu vellaiyatuku solle le ape ippe irukke renaldo va 
+   irukke matten unneku pudiche 12th renaldo va neran yen kitte kekkadhe avan ape veruvan
+   unnekane answer avan kuduppan nee yosichi paru avan unne kestte paduthunedhe ille nu solle 
+   matten but unnakane effect pottan allathaium thukki potu unne kagge vendhu yen kitte nee 
+   avan ne yeppaiyadhu dhan pakke mudium ape unne ke... avan irukkan yenne kulle apedi nu therinjja
+   kulluuuu aallathaium kellu... naa adichi soldren ape avan semalike mattan seri panne pappam ana 
+   yenne mari poi solli thepike mattan unneku onnumaiya iruppan ape unnele pesa mudiyadhu ana ape nee 
+   wait pannitu irundhe mari avan wait pannitu iruppan un answer kagge thirimbe sende podenum nu kagge ille
+   thirimbe unne kestte paduthame kude irukkenum nu. 
+
+   sorry da thanggom!
+   Happy valentine's Day...
+
+   unne idhu kepperom kestte paduthe matten promise... un nambikaiye odaike matten
+
+
+</p>
+
+<div class="sign">— Your Rens 😘</div>
+</div>
+
+<script>
+let emojis=["❤️","🩷","😘"];
+
+function createEmoji(){
+let e=document.createElement("div");
+e.className="emoji";
+e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+e.style.left=Math.random()*100+"vw";
+e.style.fontSize=(Math.random()*15+15)+"px";
+e.style.animationDuration=(Math.random()*3+3)+"s";
+document.body.appendChild(e);
+setTimeout(()=>{e.remove();},6000);
+}
+setInterval(createEmoji,400);
+</script>
+
+</body>
+</html>

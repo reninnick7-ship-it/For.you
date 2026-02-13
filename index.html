@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(#ff8fa3,#ffb3c1);
+font-family:Arial;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+bottom:-50px;
+font-size:22px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-100vh);opacity:0;}
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+z-index:2;
+position:relative;
+width:280px;
+}
+
+.card img{
+width:200px;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+h1{color:#ff4d6d;}
+
+button{
+background:#ff4d6d;
+border:none;
+padding:12px 25px;
+color:white;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+margin:10px;
+}
+
+#no{position:absolute;}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="baby.jpg">
+
+<h1>Will you be my Valentine saha? 💌</h1>
+<p>Think carefully 🥺</p>
+
+<button onclick="window.location.href='love.html'">Yes 💖</button>
+<button id="no">No 😭</button>
+
+</div>
+
+<script>
+function createHeart(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+2)+"s";
+document.body.appendChild(heart);
+setTimeout(()=>{heart.remove();},5000);
+}
+setInterval(createHeart,300);
+
+let no=document.getElementById("no");
+no.addEventListener("touchstart",moveNo);
+no.addEventListener("mouseover",moveNo);
+
+function moveNo(){
+no.style.left=Math.random()*200+"px";
+no.style.top=Math.random()*150+"px";
+}
+</script>
+
+</body>
+</html>
